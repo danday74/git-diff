@@ -52,8 +52,8 @@
     "chalk": "^2.3.2",
     "diff": "^3.5.0",
     "loglevel": "^1.6.1",
-    "shelljs": "^0.8.1",
-    "shelljs.exec": "^1.1.7"
+    "shelljs": "^0.10.0",
+    "shelljs.exec": "^1.1.8"
   },
   "devDependencies": {
     "chai": "^4.1.2",
@@ -70,6 +70,6 @@
     "sinon-chai": "^3.0.0"
   },
   "engines": {
-    "node": ">= 4.8.0"
+    "node": ">= 18"
   }
 }
